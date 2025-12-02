@@ -1,0 +1,7 @@
+node_modules/
+xray
+xray.zip
+*.log
+.env
+.DS_Store
+config-*.json

@@ -1,0 +1,21 @@
+{
+  "name": "cf-full",
+  "version": "2.0.0",
+  "description": "Cloudflare Worker Proxy + 無頭瀏覽器點擊器",
+  "main": "clicker.js",
+  "scripts": {
+    "start": "node clicker.js",
+    "click": "node clicker.js",
+    "install-xray": "bash -c 'curl -L https://github.com/XTLS/Xray-core/releases/latest/download/Xray-linux-64.zip -o xray.zip && unzip -o xray.zip xray && chmod +x xray && rm xray.zip'"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "author": "",
+  "license": "MIT"
+}
